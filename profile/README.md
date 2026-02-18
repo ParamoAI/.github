@@ -36,17 +36,6 @@ Named after the **páramo**—the rare, misty highlands found only in the northe
 
 ---
 
-## 🛠️ Our Repositories
-
-### Core
-- **[paramo.sh](https://github.com/ParamoAI/paramo.sh)** — Official website for Páramo
-- **[data](https://github.com/ParamoAI/data)** — Brand assets, design resources, and client research
-
-### OpenClaw
-- **[openclaw-workspace-paramo](https://github.com/ParamoAI/openclaw-workspace-paramo)** — Frailejon's workspace configuration
-
----
-
 ## 🌿 The Frailejón
 
 <img align="right" src="https://raw.githubusercontent.com/ParamoAI/.github/main/profile/frailejon-icon.png" alt="Frailejón" width="120">
